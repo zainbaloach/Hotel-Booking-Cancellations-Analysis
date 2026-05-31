@@ -5,7 +5,7 @@ Hotel Booking Cancellations Analysis Project
 
 
 ## Live Dashboard
-https://zainbaloach.github.io/hotel-booking-cancellations-analysis/
+https://zainbaloach.github.io/Hotel-Booking-Cancellations-Analysis/
 
 
 ## Project Files
